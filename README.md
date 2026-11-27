@@ -1,5 +1,3 @@
-# lead-recovery-ai-showcase
-Apresentação do CRM inteligente para recuperação de leads imobiliários com IA.
 # Lead Recovery AI
 
 ### CRM inteligente para recuperação de leads imobiliários com inteligência artificial
